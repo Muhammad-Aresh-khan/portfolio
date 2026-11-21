@@ -54,7 +54,7 @@ export default function Home() {
             <div className="hero-content">
               <div className="badge-container">
                 <span className="hero-badge">
-                  <span className="pulse-dot"></span> AI Engineer @ Wenawa • BSCS ’27 @ DUET
+                  <span className="pulse-dot"></span> Associate Software Engineer @ Munafah.AI • Former @ Wenawa • BSCS ’27 @ DUET
                 </span>
               </div>
               <h1 className="hero-title">
@@ -64,7 +64,7 @@ export default function Home() {
                 I build <Typewriter />
               </h2>
               <p className="hero-description">
-                AI Engineer focused on building intelligent software products, SaaS applications, web platforms, automation systems, and backend solutions that solve real-world problems. Turning ideas into functional products — from API & backend architecture to AI integration, workflow automation, and practical web apps.
+                Associate Software Engineer @ Munafah.AI (Former AI Engineer @ Wenawa) focused on building and evolving AI-powered software products, SaaS applications, web platforms, automation systems, and backend solutions that solve real-world problems. Contributing across backend engineering, AI integrations, agentic workflows, and product development.
               </p>
               <div className="hero-ctas">
                 <a href="#projects" className="btn btn-primary">
@@ -139,10 +139,10 @@ export default function Home() {
               <div className="about-bio glass-card">
                 <h3>Bridging AI, Robust Backend Systems & Product Development</h3>
                 <p>
-                  I’m an <strong>AI Engineer @ Wenawa</strong> focused on building intelligent software products, SaaS applications, web platforms, automation systems, and backend solutions that solve real-world problems.
+                  I’m an <strong>Associate Software Engineer @ Munafah.AI</strong> (and Former <strong>AI Engineer @ Wenawa</strong>), building and evolving AI-powered software products, scalable backend services, and robust agentic systems that solve real-world problems.
                 </p>
                 <p>
-                  My work sits at the intersection of <strong>Artificial Intelligence, Software Engineering, and Product Development</strong>. I enjoy turning ideas into functional products — from designing APIs and backend architecture to integrating AI capabilities, automating workflows, and building practical web applications.
+                  Having contributed to Munafah.AI from the ground up during my time at Wenawa (from early development stages to launch), I’ve officially transitioned into the core team to continue expanding the product. My work spans <strong>backend engineering, AI integrations, product architecture, and database-driven systems</strong> — converting complex functional specifications into high-performance, user-focused software.
                 </p>
                 <p>
                   My core expertise includes <strong>Python, LLMs, Agentic AI, RAG, AI automation, backend development, REST APIs, and database-driven applications</strong>, with hands-on experience using technologies such as <strong>LangChain, LangGraph, n8n, FastAPI, Django, PostgreSQL, Docker</strong>, and modern LLM platforms.
@@ -323,6 +323,7 @@ export default function Home() {
             <div className="timeline-container">
               <div className="timeline-line"></div>
               
+              {/* Munafah.AI - Current Role */}
               <div className="timeline-item">
                 <div className="timeline-marker">
                   <Briefcase size={20} />
@@ -330,12 +331,65 @@ export default function Home() {
                 <div className="timeline-content glass-card">
                   <div className="timeline-header">
                     <div className="timeline-title-group">
-                      <h3 className="role-title">AI Engineer (SaaS & Backend Engineering)</h3>
-                      <h4 className="company-name">Wenawa</h4>
+                      <h3 className="role-title">Associate Software Engineer</h3>
+                      <h4 className="company-name">Munafah.AI</h4>
                     </div>
                     <div className="timeline-meta">
                       <span className="timeline-date">
-                        <Calendar size={14} style={{ marginRight: '4px' }} /> Aug 2025 – Present
+                        <Calendar size={14} style={{ marginRight: '4px' }} /> Nov 2026 – Present
+                      </span>
+                      <span className="timeline-loc">
+                        <MapPin size={14} style={{ marginRight: '4px' }} /> Karachi, Pakistan
+                      </span>
+                    </div>
+                  </div>
+                  <div className="timeline-body">
+                    <p className="timeline-journey-note">
+                      <strong>The Full-Circle Journey:</strong> My journey with Munafah.AI began long before officially joining. While working at Wenawa, I had the opportunity to be part of Munafah's early team, contributing to building the product from the ground up across backend engineering, AI development, and product implementation — taking the platform from its early development stages to launch. Having grown deeply invested in the product and vision, I have officially joined as Associate Software Engineer to continue building and taking the product further alongside the team.
+                    </p>
+                    <p style={{ color: 'var(--text-muted)', marginBottom: '1rem', fontSize: '0.95rem' }}>
+                      Building and evolving AI-powered software products, contributing across backend engineering, AI integrations, and product development:
+                    </p>
+                    <ul className="experience-bullets">
+                      <li>
+                        <span className="bullet-point-arrow"></span>
+                        <span>Developing and maintaining <strong>backend services, APIs</strong>, and application infrastructure.</span>
+                      </li>
+                      <li>
+                        <span className="bullet-point-arrow"></span>
+                        <span>Building and integrating <strong>AI-powered features</strong> using <strong>LLMs</strong> and <strong>agentic AI workflows</strong>.</span>
+                      </li>
+                      <li>
+                        <span className="bullet-point-arrow"></span>
+                        <span>Working on <strong>product architecture</strong>, system integrations, and <strong>database-driven functionality</strong>.</span>
+                      </li>
+                      <li>
+                        <span className="bullet-point-arrow"></span>
+                        <span>Improving application performance, <strong>reliability, and scalability</strong> across production services.</span>
+                      </li>
+                      <li>
+                        <span className="bullet-point-arrow"></span>
+                        <span>Collaborating across <strong>product development</strong>, implementation, and production support.</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              {/* Wenawa - Former Role */}
+              <div className="timeline-item">
+                <div className="timeline-marker" style={{ borderColor: 'var(--accent-purple)', color: 'var(--accent-purple)', boxShadow: '0 0 15px rgba(168, 85, 247, 0.3)' }}>
+                  <Briefcase size={20} />
+                </div>
+                <div className="timeline-content glass-card">
+                  <div className="timeline-header">
+                    <div className="timeline-title-group">
+                      <h3 className="role-title">AI Engineer (SaaS & Backend Engineering)</h3>
+                      <h4 className="company-name" style={{ color: 'var(--accent-purple)' }}>Wenawa</h4>
+                    </div>
+                    <div className="timeline-meta">
+                      <span className="timeline-date">
+                        <Calendar size={14} style={{ marginRight: '4px' }} /> Aug 2025 – Nov 2026
                       </span>
                       <span className="timeline-loc">
                         <MapPin size={14} style={{ marginRight: '4px' }} /> Karachi, Pakistan
