@@ -20,9 +20,9 @@ const firaCode = Fira_Code({
 });
 
 export const metadata = {
-  title: 'Muhammad Aresh Khan | AI Engineer & Backend Architect | SaaS Products',
-  description: 'AI Engineer @ Wenawa building AI-powered SaaS & software products, LLMs & Agentic AI, and scalable FastAPI backend architectures. BSCS ’27 @ DUET.',
-  keywords: 'AI Engineer, Agentic AI, SaaS Products, FastAPI, Django, Python, LLMs, LangGraph, LangChain, PostgreSQL, Backend Developer, Muhammad Aresh Khan',
+  title: 'Muhammad Aresh Khan | Associate Software Engineer @ Munafah.AI | Former AI Engineer @ Wenawa',
+  description: 'Associate Software Engineer @ Munafah.AI | Former AI Engineer @ Wenawa | Building AI-Powered Products | LLMs, Agentic AI & Backend Engineering | BSCS ’27 @ DUET.',
+  keywords: 'Associate Software Engineer, Munafah.AI, AI Engineer, Wenawa, Agentic AI, SaaS Products, FastAPI, Django, Python, LLMs, LangGraph, LangChain, PostgreSQL, Backend Developer, Muhammad Aresh Khan',
   authors: [{ name: 'Muhammad Aresh Khan' }],
 };
 

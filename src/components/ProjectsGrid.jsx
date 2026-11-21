@@ -15,17 +15,17 @@ const projectsData = [
     {
         id: 1,
         title: "Munafah AI",
-        role: "Lead Backend & AI Engineer",
+        role: "Associate Software Engineer (Early Core Contributor ➔ Core Team)",
         category: ["backend", "agentic", "saas"],
-        desc: "A comprehensive B2B matchmaking engine and AI-driven lead enrichment platform for market intelligence.",
+        desc: "A comprehensive B2B matchmaking engine and AI-driven market intelligence platform. Contributed to building the product from the ground up during early stages at Wenawa through launch, now actively evolving the core product.",
         bullets: [
-            "Buyer Enrichment Pipeline: Automates personal contact info enrichment and market intelligence retrieval.",
-            "Seller Enrichment & Chatbot Export Manager: Gathers business metrics and enables lead exporting via chat UI.",
-            "Smart Outreach & News Feed: Integrates n8n communication workflows and niche-specific real-time news feeds."
+            "Early Team & Launch: Contributed from the ground up across backend engineering, FastAPI services, AI development, and product implementation.",
+            "Buyer & Seller Enrichment Pipelines: Automates personal contact info enrichment, market intelligence retrieval, and business metrics via chat UI.",
+            "Smart Outreach & News Feed: Integrates background n8n communication workflows, real-time niche news feeds, and chat-driven exports."
         ],
         tech: ["FastAPI", "LangChain", "RAG", "n8n", "PostgreSQL", "GCP"],
         icon: ShieldCheck,
-        status: "Enterprise Client"
+        status: "Core Product"
     },
     {
         id: 2,

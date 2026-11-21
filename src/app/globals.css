@@ -801,6 +801,21 @@ section {
     height: 14px;
 }
 
+.timeline-journey-note {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    background: rgba(0, 242, 254, 0.05);
+    border-left: 3px solid var(--accent-cyan);
+    padding: 0.85rem 1.1rem;
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 1.25rem;
+}
+
+.timeline-journey-note strong {
+    color: var(--accent-cyan);
+}
+
 .experience-bullets {
     display: flex;
     flex-direction: column;
